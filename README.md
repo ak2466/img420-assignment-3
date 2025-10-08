@@ -1,0 +1,1 @@
+I use Flocking to make my game more challenging. I spawn a number of boids which kill the player upon contact. This makes it more difficult to reach the end point before the timer runs out. This makes the game more engaging for the player. They also add some additional visual interest to the game, helping the feel and design.
