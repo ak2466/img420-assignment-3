@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b3e5mrwgik40y"]
+
+[ext_resource type="Script" uid="uid://birk0ivck7bb" path="res://Flock.cs" id="1_sg75a"]
+[ext_resource type="PackedScene" uid="uid://dht62tkwoki23" path="res://Boid.tscn" id="2_7ljx6"]
+
+[node name="boidMain" type="Node2D"]
+script = ExtResource("1_sg75a")
+NumberOfBoids = 20
+BoidScene = ExtResource("2_7ljx6")

@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment 1", "Assignment 1.csproj", "{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{4949E95C-FE94-40B2-B4F6-4D696E4FB9BA}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal
